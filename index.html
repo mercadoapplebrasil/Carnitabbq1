@@ -79,10 +79,11 @@ h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;let
 .selo span{font-family:var(--rotulo);font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase;line-height:1.15;margin-top:3px}
 .local{display:inline-block;border:2px solid var(--carvao);padding:4px 10px;margin-bottom:16px}
 @media (max-width:760px){.hero{padding:26px 0 40px}.hero .wrap{grid-template-columns:1fr;gap:28px}.selo{left:auto;right:10px;bottom:-22px;width:98px;height:98px}.selo b{font-size:33px}}
+.hero .txt{position:relative;isolation:isolate}.hero .txt::before{content:"";position:absolute;z-index:-1;top:50%;left:50%;width:min(118%,560px);aspect-ratio:1;transform:translate(-42%,-50%) rotate(-8deg);background:url(img/logo.png) center/contain no-repeat;opacity:.13;mix-blend-mode:multiply;pointer-events:none}.hero{overflow:hidden}
 </style>
 <section class="hero" id="inicio">
   <div class="wrap">
-    <div>
+    <div class="txt">
       <span class="rotulo local">Pirassununga-SP</span>
       <h1>Horas na fumaça. <span>Minutos na sua mesa.</span></h1>
       <p>Nossas carnitas vêm embaladas a vácuo. É só deixar de 10 a 15 minutos em banho-maria e servir. Ideal para o seu estabelecimento ou para o dia a dia.</p>
