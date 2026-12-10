@@ -14,6 +14,7 @@ Atualizado em 09/12/2026. Rotina, padrões e notificações: ver PADRAO.md no re
 - [x] Acessibilidade conferida (axe) nos dois modos de cor, em celular e computador: sem violação (09/12)
 - [x] Kit de identidade visual (09/12) com o logo oficial no Drive › DESENVOLVEDOR › SITES › Carnitas BBQ
 - [x] Rodapé menor (09/12)
+- [x] **Versão 1.0 (10/12/2026): lançamento público.** O número da versão fica no rodapé; mudança grande daqui pra frente vira 1.1, 1.2…
 
 ## Próximos (em ordem)
 - [ ] Conferir com o Artur: endereço ou área de entrega, horário e preços, para completar os dados estruturados
