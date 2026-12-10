@@ -274,12 +274,12 @@ html[data-tema="escuro"] #rld{color:var(--tinta)}
 </section>
 
 <style>
-.rodape{padding:40px 0 48px}
-.rodape .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:26px}
-.rodape .marca{font-size:34px}
+.rodape{padding:16px 0 22px;font-size:14px;line-height:1.5}
+.rodape .wrap{display:block}
+.rodape .marca{display:inline!important;font-size:20px!important;margin-right:8px}
 .rodape h3{font-family:var(--rotulo);font-weight:700;font-size:14px;letter-spacing:.16em;color:var(--cinza);margin-bottom:6px}
 .rodape a{font-weight:600;text-underline-offset:3px}
-.rodape p{margin:0}
+.rodape p{margin:0 0 6px}
 @media (max-width:700px){.rodape .wrap{grid-template-columns:1fr}}
 .barra{position:fixed;left:0;right:0;bottom:0;background:var(--papel);border-top:2px solid var(--carvao);padding:10px 16px;display:none;z-index:5}
 .barra.on{display:block}
@@ -292,19 +292,8 @@ body.com-pedido{padding-bottom:84px}
 
 <footer class="rodape">
   <div class="wrap">
-    <div>
-      <span class="marca">Carnitas BBQ</span>
-      <p>Carnes defumadas · Pirassununga-SP</p>
-      <p><a href="/privacidade/">Privacidade</a></p>
-    </div>
-    <div>
-      <h3>Pedidos e informações</h3>
-      <p><a href="https://wa.me/5519999059661">WhatsApp (19) 99905-9661</a></p>
-    </div>
-    <div>
-      <h3>Instagram</h3>
-      <p><a href="https://www.instagram.com/carnitas.bbq/">@carnitas.bbq</a></p>
-    </div>
+    <p><span class="marca">Carnitas BBQ</span> Carnes defumadas · Pirassununga-SP</p>
+    <p><a href="https://wa.me/5519999059661">WhatsApp (19) 99905-9661</a> · <a href="https://www.instagram.com/carnitas.bbq/">Instagram @carnitas.bbq</a> · <a href="/privacidade/">Privacidade</a></p>
   </div>
 </footer>
 
