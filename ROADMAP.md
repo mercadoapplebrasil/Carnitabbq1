@@ -2,24 +2,29 @@
 
 Cardápio de carnes defumadas do Artur, com pedido pelo WhatsApp. Repositório: mercadoapplebrasil/Carnitabbq1, ramo main (o antigo "carnitabbq" não existe mais).
 
-Atualizado em 05/12/2026. Rotina, padrões e notificações: ver PADRAO.md no repositório Bolaoloteca.
+Atualizado em 09/12/2026. Rotina, padrões e notificações: ver PADRAO.md no repositório Bolaoloteca.
 
 ## Feito
 - [x] Cardápio, pedido pelo WhatsApp e modo de preparo (05/12)
-- [x] SEO: título, og:url, dados estruturados (FoodEstablishment), robots, sitemap, 404, ícone (05/12)
+- [x] SEO: título, og:url, dados estruturados (FoodEstablishment), robots, sitemap, 404 (05/12)
+- [x] Search Console verificado e sitemap enviado (05/12)
+- [x] Logo oficial no topo, na abertura e nos ícones de app
+- [x] Modo claro (padrão) e escuro, com botão no topo (09/12)
+- [x] Padrão dos sites (09/12): ícones completos, manifest, link de pular para o conteúdo, cor da barra do navegador por tema, página de Privacidade (link no rodapé) e 404 no visual do site
+- [x] Acessibilidade conferida (axe) nos dois modos de cor, em celular e computador: sem violação (09/12)
 
 ## Próximos (em ordem)
 - [ ] Conferir com o Artur: endereço ou área de entrega, horário e preços, para completar os dados estruturados
-- [ ] Cadastrar no Google Search Console e no Perfil da Empresa no Google
-- [ ] Ícone definitivo com o logo do Artur (o atual é provisório) e manifest
+- [ ] Perfil da Empresa no Google
 - [ ] Foto própria para compartilhamento (og)
+- [ ] Hospedar as fontes no próprio site (hoje vêm do Google Fonts): mais rápido e sem enviar o IP do visitante ao Google
 
 ## Depois
-- [ ] Modo claro e escuro
 - [ ] Transferir o domínio para o Artur, se ele quiser
 
 ## Checklist de toda mudança
 - git pull --rebase antes de editar e antes de publicar (mais de uma sessão mexe nos sites).
-- Conferir em tela de celular, nos dois modos de cor quando o site tiver, e sem erro no console.
+- Conferir em tela de celular, nos dois modos de cor, e sem erro no console.
+- Página nova: link no rodapé quando fizer sentido e entrada no sitemap.xml. Se ela coletar ou mandar algo para fora, atualizar a Privacidade (fonte/sites/paginas_apoio.py no repositório Bolaoloteca).
 - Atualizar o lastmod do sitemap.xml quando mudar conteúdo.
 - Marcar aqui o que foi feito.
