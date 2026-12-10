@@ -5,6 +5,7 @@ Cardápio de carnes defumadas do Artur, com pedido pelo WhatsApp. Repositório: 
 Atualizado em 09/12/2026. Rotina, padrões e notificações: ver PADRAO.md no repositório Bolaoloteca.
 
 ## Feito
+- [x] Notificações (10/12): sino no topo; novidade do Carnitas é mandada à mão pelo aviso.json
 - [x] Cardápio, pedido pelo WhatsApp e modo de preparo (05/12)
 - [x] SEO: título, og:url, dados estruturados (FoodEstablishment), robots, sitemap, 404 (05/12)
 - [x] Search Console verificado e sitemap enviado (05/12)
