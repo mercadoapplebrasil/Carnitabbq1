@@ -12,6 +12,8 @@ Atualizado em 09/12/2026. Rotina, padrões e notificações: ver PADRAO.md no re
 - [x] Modo claro (padrão) e escuro, com botão no topo (09/12)
 - [x] Padrão dos sites (09/12): ícones completos, manifest, link de pular para o conteúdo, cor da barra do navegador por tema, página de Privacidade (link no rodapé) e 404 no visual do site
 - [x] Acessibilidade conferida (axe) nos dois modos de cor, em celular e computador: sem violação (09/12)
+- [x] Kit de identidade visual (09/12) com o logo oficial no Drive › DESENVOLVEDOR › SITES › Carnitas BBQ
+- [x] Rodapé menor (09/12)
 
 ## Próximos (em ordem)
 - [ ] Conferir com o Artur: endereço ou área de entrega, horário e preços, para completar os dados estruturados
